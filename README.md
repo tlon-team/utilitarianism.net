@@ -7,6 +7,8 @@ Official code for [_utilitarianism.net_](https://www.utilitarianism.net/) and it
 | English  | [utilitarianism.net](https://utilitarianism.net) |
 | German   | [utilitarismus.net](https://utilitarismus.net) |
 | Spanish  | [utilitarismo.net](https://utilitarismo.net) |
+| Portuguese  | coming soon |
+| French   | coming soon |
 
 To add a translation, please reach out to us and then follow the [recommended instructions](instructions/translating.md).
 
@@ -18,7 +20,7 @@ If you're new to coding, see the [detailed instructions](instructions/README.md#
 
 First time:
 
-- Install [Hugo](https://gohugo.io/getting-started/installing/) (current version is `0.143.0` _extended edition_)
+- Install [Hugo](https://gohugo.io/getting-started/installing/) (current version is `0.152.2` _extended edition_)
 
 Any time after:
 
